@@ -1,0 +1,14 @@
+{
+    "id": "q2q7ysnewminecraft",
+    "name": "Q2Q7Y S NEW MINECRAFT",
+    "version": "1.0.0",
+    "environment": "*",
+    "entrypoints": {
+        "main": ["com.y7y.Q2q7yMod"]
+    },
+    "depends": {
+        "fabricloader": ">=0.18.6",
+        "fabric-api": "*",
+        "minecraft": "~1.21.11"
+    }
+}
